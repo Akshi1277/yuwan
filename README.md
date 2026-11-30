@@ -1,36 +1,35 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Yuwan Internationals website
 
-## Getting Started
+Next.js 16 (App Router) + TypeScript + Tailwind CSS v4.
 
-First, run the development server:
+## Run locally
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+npm run dev        # http://localhost:3000
+npm run build      # production build
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Editing content
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Almost all text lives in **`src/data/site.ts`**:
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- `site` — company name, taglines, founder, phone numbers, email, and the **WhatsApp number** (`whatsapp`, digits only with country code). Change it once and every WhatsApp button updates.
+- `products` — the three featured products (Rice, G9 Cavendish Banana, Terry Towels): text, highlights, banana spec sheet, towel "ideal for" list, photos.
+- `categories`, `industries`, `reasons`, `values`, `about` — the other sections.
 
-## Learn More
+Photos are in `public/images/` (free Unsplash photos, resized). The logo trident is `public/logo-mark.png`; the favicon is `src/app/icon.png`.
 
-To learn more about Next.js, take a look at the following resources:
+## Pages
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+| Route | Page |
+|---|---|
+| `/` | Home: hero, featured products, categories, industries, about, contact |
+| `/products` | All products and categories |
+| `/products/rice`, `/products/banana`, `/products/terry-towels` | Featured product detail pages |
+| `/about` | About, why choose Yuwan, founder |
+| `/contact` | WhatsApp, phone, email, quick quote links |
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Deploy
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Easiest: push to GitHub and import the repo in [Vercel](https://vercel.com) (free tier), then add the domain `yuwaninternationals.com` in the Vercel project settings.
