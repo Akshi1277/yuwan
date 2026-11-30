@@ -56,7 +56,7 @@ export default async function ProductPage({ params }: PageProps<"/products/[slug
             </div>
           </div>
           <div className="relative aspect-[4/5] overflow-hidden rounded-[1.75rem] sm:aspect-[5/4] lg:aspect-[4/5]">
-            <Image src={p.image} alt={p.imageAlt} fill priority sizes="(min-width: 1024px) 50vw, 100vw" className="settle object-cover" />
+            <Image src={p.image} alt={p.imageAlt} fill priority sizes={p.imageWide ? "(min-width: 1024px) 80vw, 190vw" : "(min-width: 1024px) 50vw, 100vw"} className="settle object-cover" />
           </div>
         </div>
       </section>
@@ -88,7 +88,7 @@ export default async function ProductPage({ params }: PageProps<"/products/[slug
       <section className={`${p.specs ? "border-t border-line bg-cream" : ""} py-20 sm:py-24`}>
         <div className="mx-auto grid max-w-7xl items-center gap-14 px-5 sm:px-8 lg:grid-cols-2 lg:gap-20">
           <div className={`relative aspect-[4/3] overflow-hidden rounded-[1.75rem] ${p.specs ? "lg:order-2" : ""}`}>
-            <Image src={p.secondImage} alt={p.secondAlt} fill sizes="(min-width: 1024px) 50vw, 100vw" className="object-cover" />
+            <Image src={p.secondImage} alt={p.secondAlt} fill sizes="(min-width: 1024px) 67vw, 135vw" className="object-cover" />
           </div>
           <div>
             <h2 className="text-3xl sm:text-4xl">Why buyers choose our {p.name}</h2>
@@ -136,7 +136,7 @@ export default async function ProductPage({ params }: PageProps<"/products/[slug
               <li key={o.slug}>
                 <Link href={`/products/${o.slug}`} className="group flex items-center gap-5 rounded-2xl border border-line bg-white p-4 transition hover:border-gold-500">
                   <span className="relative size-24 shrink-0 overflow-hidden rounded-xl">
-                    <Image src={o.image} alt="" fill sizes="96px" className="object-cover" />
+                    <Image src={o.image} alt="" fill sizes="160px" className="object-cover" />
                   </span>
                   <span className="min-w-0 flex-1">
                     <span className="block font-display text-xl">{o.name}</span>

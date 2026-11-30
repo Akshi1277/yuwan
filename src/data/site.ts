@@ -86,6 +86,8 @@ export type Product = {
   intro: string;
   image: string;
   imageAlt: string;
+  /** Main photo is landscape, so it needs a wider download when cropped into a tall box. */
+  imageWide?: boolean;
   secondImage: string;
   secondAlt: string;
   pillars: string[];
@@ -105,6 +107,7 @@ export const products: Product[] = [
       "Premium-quality rice sourced directly from Indian farms, cleaned, packed and shipped to importers and distributors across global markets.",
     image: "/images/rice.jpg",
     imageAlt: "Close-up of long-grain white rice",
+    imageWide: true,
     secondImage: "/images/rice-field.jpg",
     secondAlt: "Green rice paddy field in India",
     pillars: ["100% Natural", "Directly from farm", "Pure & authentic"],

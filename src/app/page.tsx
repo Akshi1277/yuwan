@@ -16,7 +16,7 @@ export default function Home() {
           alt="Container ships being loaded at a busy port at dusk"
           fill
           priority
-          sizes="100vw"
+          sizes="(max-width: 768px) 250vw, 100vw"
           className="settle -z-10 object-cover object-center"
         />
         <div className="absolute inset-0 -z-10 bg-gradient-to-r from-navy-950 via-navy-950/85 to-navy-950/30" />
@@ -171,7 +171,7 @@ export default function Home() {
               src="/images/port-terminal.jpg"
               alt="Aerial view of a container terminal at night"
               fill
-              sizes="(min-width: 1024px) 50vw, 100vw"
+              sizes="(min-width: 1024px) 95vw, 190vw"
               className="object-cover"
             />
             <p className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-navy-950 to-transparent p-8 pt-24 font-display text-3xl text-paper italic">

@@ -58,7 +58,7 @@ export default function AboutPage() {
       <section className="py-20 sm:py-24">
         <div className="mx-auto max-w-7xl px-5 sm:px-8">
           <div className="grid items-center gap-10 rounded-[1.75rem] bg-navy-950 p-8 text-paper sm:p-12 lg:grid-cols-[auto_1fr_auto] lg:gap-14">
-            <Image src="/logo-mark.png" alt="" width={90} height={116} className="h-28 w-auto" />
+            <Image src="/logo-mark.png" alt="" width={87} height={116} className="h-28 w-auto" />
             <div>
               <p className="font-display text-3xl">{site.founder.name}</p>
               <p className="mt-1 text-sm font-semibold tracking-[0.2em] text-gold-400 uppercase">{site.founder.role}</p>

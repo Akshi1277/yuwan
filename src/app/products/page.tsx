@@ -32,7 +32,7 @@ export default function ProductsPage() {
                       src={p.image}
                       alt={p.imageAlt}
                       fill
-                      sizes="(min-width: 768px) 33vw, 100vw"
+                      sizes="(min-width: 768px) 50vw, 190vw"
                       className="object-cover transition duration-[1200ms] ease-out-expo group-hover:scale-[1.05]"
                     />
                     <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-navy-950/90 to-transparent p-6 pt-20">

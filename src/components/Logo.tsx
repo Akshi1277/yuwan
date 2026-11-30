@@ -10,9 +10,9 @@ export function Logo({ size = "md" }: { size?: "md" | "lg" }) {
         <Image
           src="/logo-mark.png"
           alt=""
-          width={big ? 52 : 34}
-          height={big ? 67 : 44}
-          className={big ? "-mb-2.5 -mx-0.5" : "-mb-1.5 -mx-px"}
+          width={big ? 38 : 27}
+          height={big ? 51 : 36}
+          className={big ? "ml-0.5 -mr-2 -mb-2" : "ml-px -mr-1.5 -mb-1.5"}
           priority
         />
         AN
