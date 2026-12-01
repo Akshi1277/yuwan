@@ -10,7 +10,7 @@ export default function Home() {
   return (
     <>
       {/* Hero */}
-      <section className="relative isolate overflow-hidden bg-navy-950 text-paper">
+      <section className="relative isolate flex min-h-[calc(100svh-4.5rem)] flex-col overflow-hidden bg-navy-950 text-paper">
         <Image
           src="/images/hero-port.jpg"
           alt="Container ships being loaded at a busy port at dusk"
@@ -22,25 +22,28 @@ export default function Home() {
         <div className="absolute inset-0 -z-10 bg-gradient-to-r from-navy-950 via-navy-950/85 to-navy-950/30" />
         <div className="absolute inset-x-0 bottom-0 -z-10 h-40 bg-gradient-to-t from-navy-950 to-transparent" />
 
-        <div className="mx-auto max-w-7xl px-5 pt-20 pb-14 sm:px-8 sm:pt-28 lg:pt-32">
-          <p className="rise font-display text-xl text-gold-300 italic sm:text-2xl">{site.promise}</p>
-          <h1 className="rise mt-5 max-w-4xl text-5xl leading-[1.02] [animation-delay:100ms] sm:text-7xl lg:text-[5.5rem]">
-            Premium Indian products, delivered worldwide.
-          </h1>
-          <p className="rise mt-7 max-w-xl text-lg leading-relaxed text-paper/80 [animation-delay:200ms]">
-            Quality products, global reach. Yuwan Internationals sources rice, fresh produce, textiles and more from
-            trusted Indian suppliers and ships them to buyers across the world.
-          </p>
-          <div className="rise mt-10 flex flex-wrap gap-3 [animation-delay:300ms]">
-            <Button href={waLink()}>
-              <WhatsAppIcon className="size-4" /> Enquire on WhatsApp
-            </Button>
-            <Button href="#featured" variant="outlineLight">
-              Explore products <ArrowRight className="size-4" />
-            </Button>
+        <div className="mx-auto flex w-full max-w-7xl flex-1 flex-col px-5 pt-12 pb-10 sm:px-8 lg:pt-14">
+          {/* Hero copy sits centred in one screen; the benefits row is pinned to the bottom. */}
+          <div className="my-auto">
+            <p className="rise font-display text-xl text-gold-300 italic sm:text-2xl">{site.promise}</p>
+            <h1 className="rise mt-5 max-w-4xl text-[clamp(3rem,min(6.5vw,8.5svh),5.5rem)] leading-[1.02] [animation-delay:100ms]">
+              Premium Indian products, delivered worldwide.
+            </h1>
+            <p className="rise mt-6 max-w-xl text-lg leading-relaxed text-paper/80 [animation-delay:200ms]">
+              Quality products, global reach. Yuwan Internationals sources rice, fresh produce, textiles and more from
+              trusted Indian suppliers and ships them to buyers across the world.
+            </p>
+            <div className="rise mt-8 flex flex-wrap gap-3 [animation-delay:300ms]">
+              <Button href={waLink()}>
+                <WhatsAppIcon className="size-4" /> Enquire on WhatsApp
+              </Button>
+              <Button href="#featured" variant="outlineLight">
+                Explore products <ArrowRight className="size-4" />
+              </Button>
+            </div>
           </div>
 
-          <ul className="mt-16 grid grid-cols-2 gap-x-6 gap-y-6 border-t border-gold-500/25 pt-8 sm:grid-cols-3 lg:grid-cols-6">
+          <ul className="mt-12 grid grid-cols-2 gap-x-6 gap-y-6 border-t border-gold-500/25 pt-8 sm:grid-cols-3 lg:grid-cols-6">
             {values.map(({ icon: Icon, title }) => (
               <li key={title} className="flex items-start gap-3 text-sm text-paper/85">
                 <Icon className="mt-0.5 size-5 shrink-0 text-gold-400" strokeWidth={1.6} />
