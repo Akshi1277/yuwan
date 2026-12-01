@@ -45,7 +45,7 @@ export const site = {
     "Yuwan International is an Indian import–export company supplying premium rice, G9 Cavendish bananas, terry towels and a wide range of Indian products to buyers worldwide.",
   founder: { name: "Amit Amle", role: "Founder" },
   phones: ["+91 98334 44909", "+91 87798 54878"],
-  email: "yuwaninternationals@gmail.com",
+  email: "yuwaninternational@gmail.com",
   // WhatsApp number in international format, digits only. Change here to update every WhatsApp link.
   whatsapp: "919833444909",
 };
