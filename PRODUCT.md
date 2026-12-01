@@ -1,6 +1,6 @@
-# Yuwan Internationals — product context
+# Yuwan International — product context
 
-**What:** Company website for Yuwan Internationals, an Indian import/export company (founder: Amit Amle). Tagline: "Global Trade. Local Trust." / "Bridging Indian Quality to Global Markets".
+**What:** Company website for Yuwan International, an Indian import/export company (founder: Amit Amle). Tagline: "Global Trade. Local Trust." / "Bridging Indian Quality to Global Markets".
 
 **Who visits:** International importers, distributors, wholesalers, hotel/hospital procurement — mostly B2B buyers evaluating a supplier, often arriving from a WhatsApp/flyer link on mobile, or at a desk.
 

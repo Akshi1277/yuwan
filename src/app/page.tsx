@@ -30,7 +30,7 @@ export default function Home() {
               Premium Indian products, delivered worldwide.
             </h1>
             <p className="rise mt-6 max-w-xl text-lg leading-relaxed text-paper/80 [animation-delay:200ms]">
-              Quality products, global reach. Yuwan Internationals sources rice, fresh produce, textiles and more from
+              Quality products, global reach. Yuwan International sources rice, fresh produce, textiles and more from
               trusted Indian suppliers and ships them to buyers across the world.
             </p>
             <div className="rise mt-8 flex flex-wrap gap-3 [animation-delay:300ms]">

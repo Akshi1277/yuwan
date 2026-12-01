@@ -37,12 +37,12 @@ import {
 } from "lucide-react";
 
 export const site = {
-  name: "Yuwan Internationals",
+  name: "Yuwan International",
   tagline: "Global Trade. Local Trust.",
   promise: "Bridging Indian Quality to Global Markets",
   url: "https://yuwaninternational.com",
   description:
-    "Yuwan Internationals is an Indian import–export company supplying premium rice, G9 Cavendish bananas, terry towels and a wide range of Indian products to buyers worldwide.",
+    "Yuwan International is an Indian import–export company supplying premium rice, G9 Cavendish bananas, terry towels and a wide range of Indian products to buyers worldwide.",
   founder: { name: "Amit Amle", role: "Founder" },
   phones: ["+91 98334 44909", "+91 87798 54878"],
   email: "yuwaninternationals@gmail.com",
@@ -52,11 +52,11 @@ export const site = {
 
 export const tel = (phone: string) => `tel:${phone.replace(/\s/g, "")}`;
 
-export const waLink = (message = "Hello Yuwan Internationals, I would like to enquire about your products.") =>
+export const waLink = (message = "Hello Yuwan International, I would like to enquire about your products.") =>
   `https://wa.me/${site.whatsapp}?text=${encodeURIComponent(message)}`;
 
 export const quoteLink = (product: string) =>
-  waLink(`Hello Yuwan Internationals, I would like a quotation for ${product}. Quantity: __ / Destination port: __`);
+  waLink(`Hello Yuwan International, I would like a quotation for ${product}. Quantity: __ / Destination port: __`);
 
 export const nav = [
   { href: "/", label: "Home" },
@@ -211,7 +211,7 @@ export const reasons: Item[] = [
 ];
 
 export const about = [
-  "Yuwan Internationals is a global trade and import–export company, committed to connecting businesses across international markets.",
+  "Yuwan International is a global trade and import–export company, committed to connecting businesses across international markets.",
   "We focus on sourcing and supplying a wide range of quality products, ensuring reliability, transparency and long-term partnerships worldwide.",
 ];
 

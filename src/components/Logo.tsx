@@ -1,6 +1,6 @@
 import Image from "next/image";
 
-/** Wordmark: YU + trident + AN over INTERNATIONALS, matching the printed brand. */
+/** Wordmark: YU + trident + AN over INTERNATIONAL, matching the printed brand. */
 export function Logo({ size = "md" }: { size?: "md" | "lg" }) {
   const big = size === "lg";
   return (
@@ -18,9 +18,9 @@ export function Logo({ size = "md" }: { size?: "md" | "lg" }) {
         AN
       </span>
       <span
-        className={`mt-1 font-mark text-gold-300/90 ${big ? "text-sm tracking-[0.32em]" : "text-[0.6875rem] tracking-[0.2em]"}`}
+        className={`mt-1 font-mark text-gold-300/90 ${big ? "text-sm tracking-[0.38em]" : "text-[0.6875rem] tracking-[0.26em]"}`}
       >
-        INTERNATIONALS
+        INTERNATIONAL
       </span>
     </span>
   );

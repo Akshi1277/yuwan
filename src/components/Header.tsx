@@ -17,7 +17,7 @@ export function Header() {
   return (
     <header className="sticky top-0 z-40 border-b border-gold-500/20 bg-navy-950/95 backdrop-blur-md">
       <div className="mx-auto flex h-18 max-w-7xl items-center justify-between px-5 sm:px-8">
-        <Link href="/" aria-label="Yuwan Internationals home">
+        <Link href="/" aria-label="Yuwan International home">
           <Logo />
         </Link>
 

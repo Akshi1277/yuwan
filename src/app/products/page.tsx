@@ -9,7 +9,7 @@ import { categories, industries, products } from "@/data/site";
 export const metadata: Metadata = {
   title: "Products",
   description:
-    "Rice, G9 Cavendish bananas, terry towels, textiles, industrial products, food ingredients and chemicals: export products from Yuwan Internationals.",
+    "Rice, G9 Cavendish bananas, terry towels, textiles, industrial products, food ingredients and chemicals: export products from Yuwan International.",
 };
 
 export default function ProductsPage() {

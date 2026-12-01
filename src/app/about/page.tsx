@@ -7,7 +7,7 @@ import { about, reasons, site, tel, values } from "@/data/site";
 
 export const metadata: Metadata = {
   title: "About us",
-  description: "Yuwan Internationals is a global trade and import–export company connecting Indian suppliers with buyers worldwide.",
+  description: "Yuwan International is a global trade and import–export company connecting Indian suppliers with buyers worldwide.",
 };
 
 export default function AboutPage() {
@@ -20,7 +20,7 @@ export default function AboutPage() {
       <section className="py-20 sm:py-28">
         <div className="mx-auto grid max-w-7xl items-center gap-14 px-5 sm:px-8 lg:grid-cols-2 lg:gap-20">
           <div>
-            <h2 className="text-3xl sm:text-4xl">About Yuwan Internationals</h2>
+            <h2 className="text-3xl sm:text-4xl">About Yuwan International</h2>
             {about.map((t) => (
               <p key={t} className="mt-5 text-lg leading-relaxed text-muted">
                 {t}

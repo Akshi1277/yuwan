@@ -1,4 +1,4 @@
-# Yuwan Internationals website
+# Yuwan International website
 
 Next.js 16 (App Router) + TypeScript + Tailwind CSS v4.
 
