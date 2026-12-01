@@ -12,6 +12,17 @@ const nextConfig: NextConfig = {
       },
     },
   },
+  async redirects() {
+    return [
+      // One canonical host: send www to the bare domain so search engines see a single site.
+      {
+        source: "/:path*",
+        has: [{ type: "host", value: "www.yuwaninternational.com" }],
+        destination: "https://yuwaninternational.com/:path*",
+        permanent: true,
+      },
+    ];
+  },
 };
 
 export default nextConfig;

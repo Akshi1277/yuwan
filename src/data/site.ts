@@ -40,7 +40,7 @@ export const site = {
   name: "Yuwan Internationals",
   tagline: "Global Trade. Local Trust.",
   promise: "Bridging Indian Quality to Global Markets",
-  url: "https://www.yuwaninternationals.com",
+  url: "https://yuwaninternational.com",
   description:
     "Yuwan Internationals is an Indian import–export company supplying premium rice, G9 Cavendish bananas, terry towels and a wide range of Indian products to buyers worldwide.",
   founder: { name: "Amit Amle", role: "Founder" },

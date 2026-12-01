@@ -32,4 +32,16 @@ Photos are in `public/images/` (free Unsplash photos, resized). The logo trident
 
 ## Deploy
 
-Easiest: push to GitHub and import the repo in [Vercel](https://vercel.com) (free tier), then add the domain `yuwaninternationals.com` in the Vercel project settings.
+Live at **https://yuwaninternational.com** (`www` redirects to it).
+
+Hosted on the VPS as a Docker container behind Traefik (which handles HTTPS via Let's Encrypt), the same way as the other sites on that server:
+
+- Folder: `/opt/apps/projects/yuwan/` — `docker-compose.yml` + `frontend/` (a clone of this repo, built with the `Dockerfile`).
+- DNS (Hostinger): `A @ → 147.93.84.214`, `CNAME www → yuwaninternational.com`.
+
+To ship an update after pushing to `main`:
+
+```bash
+ssh deployer@147.93.84.214
+cd /opt/apps/projects/yuwan && git -C frontend pull && docker compose up -d --build
+```
