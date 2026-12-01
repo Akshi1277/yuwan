@@ -4,7 +4,7 @@ import { ArrowRight, ArrowUpRight } from "lucide-react";
 import { Button } from "@/components/Button";
 import { ContactBand } from "@/components/ContactBand";
 import { WhatsAppIcon } from "@/components/WhatsAppIcon";
-import { about, categories, industries, products, quoteLink, reasons, site, values, waLink } from "@/data/site";
+import { about, categories, products, quoteLink, reasons, site, values, waLink } from "@/data/site";
 
 export default function Home() {
   return (
@@ -96,9 +96,7 @@ export default function Home() {
                   <ul className="mt-7 grid gap-4 sm:grid-cols-2">
                     {p.highlights.slice(0, 4).map(({ icon: Icon, title }) => (
                       <li key={title} className="flex items-center gap-3 text-sm font-medium">
-                        <span className="grid size-9 shrink-0 place-items-center rounded-full bg-navy-900 text-gold-400">
-                          <Icon className="size-4" strokeWidth={1.8} />
-                        </span>
+                        <Icon className="size-5 shrink-0 text-gold-500" strokeWidth={1.7} />
                         {title}
                       </li>
                     ))}
@@ -149,25 +147,8 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Industries */}
-      <section className="py-20">
-        <div className="mx-auto max-w-7xl px-5 sm:px-8">
-          <h2 className="text-center text-3xl sm:text-4xl">Key industries we serve</h2>
-          <ul className="mt-12 grid grid-cols-2 gap-y-10 sm:grid-cols-4 lg:grid-cols-7">
-            {industries.map(({ icon: Icon, title }) => (
-              <li key={title} className="flex flex-col items-center gap-4 px-2 text-center text-sm font-medium">
-                <span className="grid size-16 place-items-center rounded-full border border-gold-500/50 bg-navy-900 text-gold-400">
-                  <Icon className="size-7" strokeWidth={1.5} />
-                </span>
-                {title}
-              </li>
-            ))}
-          </ul>
-        </div>
-      </section>
-
       {/* About + why */}
-      <section className="pb-24 sm:pb-32">
+      <section className="py-24 sm:py-32">
         <div className="mx-auto grid max-w-7xl items-start gap-14 px-5 sm:px-8 lg:grid-cols-2 lg:gap-20">
           <div className="relative aspect-[4/5] overflow-hidden rounded-[1.75rem]">
             <Image
@@ -194,9 +175,7 @@ export default function Home() {
             <ul className="mt-6 divide-y divide-line border-y border-line">
               {reasons.map(({ icon: Icon, title, text }) => (
                 <li key={title} className="flex gap-5 py-5">
-                  <span className="grid size-11 shrink-0 place-items-center rounded-full bg-navy-900 text-gold-400">
-                    <Icon className="size-5" strokeWidth={1.7} />
-                  </span>
+                  <Icon className="mt-0.5 size-6 shrink-0 text-gold-500" strokeWidth={1.6} />
                   <div>
                     <p className="font-semibold">{title}</p>
                     <p className="text-muted">{text}</p>

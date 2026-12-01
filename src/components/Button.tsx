@@ -2,8 +2,8 @@ import Link from "next/link";
 import type { ReactNode } from "react";
 
 const styles = {
-  gold: "bg-gold-500 text-navy-950 hover:bg-gold-400 shadow-[0_6px_20px_-8px_rgba(196,154,60,0.7)]",
-  navy: "bg-navy-900 text-paper hover:bg-navy-800 shadow-[0_6px_20px_-10px_rgba(13,28,59,0.7)]",
+  gold: "bg-gold-500 text-navy-950 hover:bg-gold-400",
+  navy: "bg-navy-900 text-paper hover:bg-navy-800",
   outlineLight: "border border-paper/40 text-paper hover:border-gold-400 hover:text-gold-300",
   outlineDark: "border border-navy-900/25 text-navy-900 hover:border-navy-900 hover:bg-navy-900 hover:text-paper",
 };

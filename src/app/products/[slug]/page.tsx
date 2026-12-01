@@ -91,14 +91,12 @@ export default async function ProductPage({ params }: PageProps<"/products/[slug
             <Image src={p.secondImage} alt={p.secondAlt} fill sizes="(min-width: 1024px) 67vw, 135vw" className="object-cover" />
           </div>
           <div>
-            <h2 className="text-3xl sm:text-4xl">Why buyers choose our {p.name}</h2>
+            <h2 className="text-3xl sm:text-4xl">Product highlights</h2>
             <ul className="mt-8 grid gap-x-8 gap-y-7 sm:grid-cols-2">
               {p.highlights.map(({ icon: Icon, title, text }) => (
                 <li key={title}>
-                  <span className="grid size-11 place-items-center rounded-full bg-navy-900 text-gold-400">
-                    <Icon className="size-5" strokeWidth={1.7} />
-                  </span>
-                  <p className="mt-4 font-semibold">{title}</p>
+                  <Icon className="size-6 text-gold-500" strokeWidth={1.6} />
+                  <p className="mt-3 font-semibold">{title}</p>
                   <p className="mt-1 text-sm leading-relaxed text-muted">{text}</p>
                 </li>
               ))}
