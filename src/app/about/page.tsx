@@ -1,3 +1,4 @@
+import { EmailText } from "@/components/EmailText";
 import type { Metadata } from "next";
 import Image from "next/image";
 import { Mail, Phone } from "lucide-react";
@@ -75,8 +76,8 @@ export default function AboutPage() {
                 </li>
               ))}
               <li>
-                <a href={`mailto:${site.email}`} className="inline-flex items-center gap-2.5 break-all hover:text-gold-300">
-                  <Mail className="size-4 shrink-0 text-gold-400" /> {site.email}
+                <a href={`mailto:${site.email}`} className="inline-flex items-center gap-2.5 break-words hover:text-gold-300">
+                  <Mail className="size-4 shrink-0 text-gold-400" /> <EmailText email={site.email} />
                 </a>
               </li>
             </ul>

@@ -1,3 +1,4 @@
+import { EmailText } from "@/components/EmailText";
 import Link from "next/link";
 import { Mail, Phone } from "lucide-react";
 import { nav, products, site, tel, waLink } from "@/data/site";
@@ -18,7 +19,7 @@ export function Footer() {
 
         <div>
           <h2 className="font-sans text-xs font-semibold tracking-[0.2em] text-gold-400 uppercase">Explore</h2>
-          <ul className="mt-5 space-y-3 text-sm">
+          <ul className="mt-3 text-sm [&_a]:min-h-11 sm:[&_a]:min-h-9 [&_a]:inline-flex [&_a]:items-center">
             {nav.map((n) => (
               <li key={n.href}>
                 <Link href={n.href} className="hover:text-gold-300">
@@ -31,7 +32,7 @@ export function Footer() {
 
         <div>
           <h2 className="font-sans text-xs font-semibold tracking-[0.2em] text-gold-400 uppercase">Featured</h2>
-          <ul className="mt-5 space-y-3 text-sm">
+          <ul className="mt-3 text-sm [&_a]:min-h-11 sm:[&_a]:min-h-9 [&_a]:inline-flex [&_a]:items-center">
             {products.map((p) => (
               <li key={p.slug}>
                 <Link href={`/products/${p.slug}`} className="hover:text-gold-300">
@@ -44,7 +45,7 @@ export function Footer() {
 
         <div>
           <h2 className="font-sans text-xs font-semibold tracking-[0.2em] text-gold-400 uppercase">Get in touch</h2>
-          <ul className="mt-5 space-y-3 text-sm">
+          <ul className="mt-3 text-sm [&_a]:min-h-11 sm:[&_a]:min-h-9 [&_a]:inline-flex [&_a]:items-center">
             {site.phones.map((p) => (
               <li key={p}>
                 <a href={tel(p)} className="inline-flex items-center gap-2.5 hover:text-gold-300">
@@ -53,8 +54,8 @@ export function Footer() {
               </li>
             ))}
             <li>
-              <a href={`mailto:${site.email}`} className="inline-flex items-center gap-2.5 break-all hover:text-gold-300">
-                <Mail className="size-4 shrink-0 text-gold-400" /> {site.email}
+              <a href={`mailto:${site.email}`} className="inline-flex items-center gap-2.5 break-words hover:text-gold-300">
+                <Mail className="size-4 shrink-0 text-gold-400" /> <EmailText email={site.email} />
               </a>
             </li>
             <li>

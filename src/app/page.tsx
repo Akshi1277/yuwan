@@ -43,7 +43,8 @@ export default function Home() {
             </div>
           </div>
 
-          <ul className="mt-12 grid grid-cols-2 gap-x-6 gap-y-6 border-t border-gold-500/25 pt-8 sm:grid-cols-3 lg:grid-cols-6">
+          {/* sm:pr-16 keeps the row clear of the floating WhatsApp button. */}
+          <ul className="mt-12 grid grid-cols-2 gap-x-6 gap-y-6 border-t border-gold-500/25 pt-8 sm:grid-cols-3 sm:pr-16 lg:grid-cols-6">
             {values.map(({ icon: Icon, title }) => (
               <li key={title} className="flex items-start gap-3 text-sm text-paper/85">
                 <Icon className="mt-0.5 size-5 shrink-0 text-gold-400" strokeWidth={1.6} />
@@ -69,7 +70,7 @@ export default function Home() {
               <article key={p.slug} className="grid items-center gap-10 lg:grid-cols-12 lg:gap-16">
                 <Link
                   href={`/products/${p.slug}`}
-                  className={`group relative block aspect-[4/3] overflow-hidden rounded-[1.75rem] bg-cream lg:col-span-7 ${
+                  className={`group relative block aspect-[4/3] overflow-hidden md:aspect-[16/9] lg:aspect-[4/3] rounded-[1.75rem] bg-cream lg:col-span-7 ${
                     i % 2 ? "lg:order-2" : ""
                   }`}
                 >

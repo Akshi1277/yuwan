@@ -1,3 +1,4 @@
+import { EmailText } from "@/components/EmailText";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight, Mail, Phone, UserRound } from "lucide-react";
@@ -25,17 +26,17 @@ export default function ContactPage() {
 
       <section className="py-20 sm:py-24">
         <div className="mx-auto grid max-w-7xl gap-10 px-5 sm:px-8 lg:grid-cols-[1.1fr_1fr] lg:gap-16">
-          <div>
+          <div className="min-w-0">
             <a
               href={waLink()}
               target="_blank"
               rel="noopener noreferrer"
-              className="group flex items-center gap-6 rounded-[1.75rem] bg-navy-950 p-8 text-paper transition hover:bg-navy-900 sm:p-10"
+              className="group flex items-center gap-4 rounded-[1.75rem] bg-navy-950 p-6 text-paper transition hover:bg-navy-900 sm:gap-6 sm:p-10"
             >
-              <span className="grid size-16 shrink-0 place-items-center rounded-full bg-[#25d366] text-white">
+              <span className="grid size-14 shrink-0 place-items-center rounded-full bg-[#25d366] sm:size-16 text-white">
                 <WhatsAppIcon className="size-8" />
               </span>
-              <span className="flex-1">
+              <span className="min-w-0 flex-1">
                 <span className="block font-display text-2xl sm:text-3xl">Chat on WhatsApp</span>
                 <span className="mt-1 block text-paper/70">The quickest way to reach us for enquiries and quotations.</span>
               </span>
@@ -49,7 +50,7 @@ export default function ContactPage() {
                     <Icon className="size-5 shrink-0 text-gold-500" />
                     <span className="min-w-0">
                       <span className="block text-xs font-semibold tracking-[0.14em] text-muted uppercase">{label}</span>
-                      <span className="block text-lg font-medium break-all tabular-nums">{value}</span>
+                      <span className="block text-lg font-medium [overflow-wrap:anywhere] tabular-nums">{value.includes("@") ? <EmailText email={value} /> : value}</span>
                     </span>
                   </a>
                 </li>
@@ -64,7 +65,7 @@ export default function ContactPage() {
             </ul>
           </div>
 
-          <div>
+          <div className="min-w-0">
             <h2 className="text-3xl">Request a quote</h2>
             <p className="mt-3 text-muted">Pick a product to open WhatsApp with your enquiry ready to send.</p>
             <ul className="mt-8 space-y-3">

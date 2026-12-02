@@ -131,9 +131,9 @@ export default async function ProductPage({ params }: PageProps<"/products/[slug
           <h2 className="text-2xl sm:text-3xl">Other featured products</h2>
           <ul className="mt-8 grid gap-6 sm:grid-cols-2">
             {others.map((o) => (
-              <li key={o.slug}>
-                <Link href={`/products/${o.slug}`} className="group flex items-center gap-5 rounded-2xl border border-line bg-white p-4 transition hover:border-gold-500">
-                  <span className="relative size-24 shrink-0 overflow-hidden rounded-xl">
+              <li key={o.slug} className="min-w-0">
+                <Link href={`/products/${o.slug}`} className="group flex items-center gap-4 rounded-2xl border border-line bg-white p-4 sm:gap-5 transition hover:border-gold-500">
+                  <span className="relative size-20 shrink-0 overflow-hidden rounded-xl sm:size-24">
                     <Image src={o.image} alt="" fill sizes="160px" className="object-cover" />
                   </span>
                   <span className="min-w-0 flex-1">

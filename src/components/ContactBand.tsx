@@ -1,3 +1,4 @@
+import { EmailText } from "@/components/EmailText";
 import { Mail, Phone } from "lucide-react";
 import { site, tel, waLink } from "@/data/site";
 import { Button } from "./Button";
@@ -48,8 +49,8 @@ export function ContactBand({ title = "Looking for a reliable Indian supplier?" 
               href={`mailto:${site.email}`}
               className="flex items-center justify-between gap-4 bg-navy-950/40 px-6 py-5 transition hover:bg-navy-950/70"
             >
-              <span className="flex min-w-0 items-center gap-3 break-all sm:text-lg">
-                <Mail className="size-5 shrink-0 text-gold-400" /> {site.email}
+              <span className="flex min-w-0 items-center gap-3 break-words sm:text-lg">
+                <Mail className="size-5 shrink-0 text-gold-400" /> <EmailText email={site.email} />
               </span>
               <span className="text-sm text-gold-300">Email</span>
             </a>
