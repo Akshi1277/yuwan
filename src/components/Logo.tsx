@@ -12,7 +12,7 @@ export function Logo({ size = "md" }: { size?: "md" | "lg" }) {
           alt=""
           width={big ? 38 : 30}
           height={big ? 51 : 40}
-          className={big ? "ml-0.5 -mr-2 -mb-2" : "ml-px -mr-1.5 -mb-1.5"}
+          className={big ? "ml-0.5 mr-1 -mb-2" : "ml-px mr-0.5 -mb-1.5"}
           priority
         />
         AN
