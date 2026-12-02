@@ -18,7 +18,7 @@ export function Logo({ size = "md" }: { size?: "md" | "lg" }) {
         AN
       </span>
       <span
-        className={`mt-1 font-mark text-gold-300/90 ${big ? "text-sm tracking-[0.38em]" : "text-[0.6875rem] tracking-[0.26em]"}`}
+        className={`font-mark text-gold-300/90 ${big ? "mt-3.5 text-sm tracking-[0.38em]" : "mt-2.5 text-[0.6875rem] tracking-[0.26em]"}`}
       >
         INTERNATIONAL
       </span>
